@@ -1,0 +1,33 @@
+{
+	
+	"item.simple_electrum.raw_silver": "銀の原石",
+	"item.simple_electrum.silver_ingot": "銀インゴット",
+	"item.simple_electrum.silver_nugget": "銀塊",
+	"item.simple_electrum.electrum_blend": "エレクトラム混合物",
+	"item.simple_electrum.electrum_ingot": "エレクトラムインゴット",
+	"item.simple_electrum.electrum_nugget": "エレクトラム塊",
+
+	"item.simple_electrum.silver_helmet": "銀のヘルメット",
+	"item.simple_electrum.silver_chestplate": "銀のチェストプレート",
+	"item.simple_electrum.silver_leggings": "銀のレギンス",
+	"item.simple_electrum.silver_boots": "銀のブーツ",
+
+	"item.simple_electrum.silver_sword": "銀の剣",
+	"item.simple_electrum.silver_pickaxe": "銀のツルハシ",
+	"item.simple_electrum.silver_axe": "銀の斧",
+	"item.simple_electrum.silver_shovel": "銀のシャベル",
+	"item.simple_electrum.silver_hoe": "銀のクワ",
+	
+	"item.simple_electrum.electrum_sword": "エレクトラムの剣",
+	"item.simple_electrum.electrum_pickaxe": "エレクトラムのツルハシ",
+	"item.simple_electrum.electrum_axe": "エレクトラムの斧",
+	"item.simple_electrum.electrum_shovel": "エレクトラムのシャベル",
+	"item.simple_electrum.electrum_hoe": "エレクトラムのクワ",
+
+	"block.simple_electrum.silver_ore": "銀鉱石",
+	"block.simple_electrum.deepslate_silver_ore": "深層銀鉱石",
+	"block.simple_electrum.nether_silver_ore": "ネザー銀鉱石",
+	"block.simple_electrum.raw_silver_block": "銀の原石ブロック",
+	"block.simple_electrum.silver_block": "銀ブロック",
+	"block.simple_electrum.electrum_block": "エレクトラムブロック"
+}
